@@ -1,0 +1,32 @@
+{
+    "name": "traedark",
+    "displayName": "Trae Dark",
+    "description": "Clone of Trae Dark theme from Trae IDE",
+    "version": "1.0.0",
+    "publisher": "LadyBeGood",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "keywords": [
+        "theme",
+        "dark",
+        "trae"
+    ],
+    "icon": "./assets/icon.png",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/LadyBeGood/TraeDark"
+    },
+    "contributes": {
+        "themes": [
+            {
+                "label": "Trae Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/trae-dark.json"
+            }
+        ]
+    }
+}
