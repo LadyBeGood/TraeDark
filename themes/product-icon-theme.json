@@ -1,0 +1,17 @@
+{
+    "fonts": [
+        {
+            "id": "files",
+            "src": [{
+                "path": "./my-font.woff",
+                "format": "woff"
+            }]
+        }
+    ],
+    "iconDefinitions": {
+        "explorer-view-icon": {
+            "fontCharacter": "\\e800"
+        }
+    }
+
+}

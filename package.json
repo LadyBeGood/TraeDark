@@ -27,6 +27,13 @@
                 "uiTheme": "vs-dark",
                 "path": "./themes/trae-dark.json"
             }
+        ],
+        "productIconThemes": [
+            {
+                "id": "my-product-icons",
+                "label": "My Product Icons",
+                "path": "./themes/product-icon-theme.json"
+            }
         ]
     }
 }
