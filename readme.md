@@ -1,6 +1,6 @@
 # Trae Dark Theme
 
-An unofficial copy of the trae dark VS Code theme.
+An unofficial copy of the Trae Dark theme for Visual Studio Code.
 
 ## Screenshots
 <img src="./assets/screenshot-1.png" alt="Theme preview 1">
